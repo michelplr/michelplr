@@ -281,9 +281,13 @@ integration for modern web applications.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=michelplr&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=michelplr&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=michelplr&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=michelplr&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -294,6 +298,23 @@ integration for modern web applications.
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=michelplr&theme=tokyo-night&hide_border=true"/>
 
 </div>
+
+### Development Milestone
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/COMMITS-10-7139bd?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/REPOSITORIES-2-087aab?style=for-the-badge&logo=github&logoColor=white"/>
+
+</div>
+
+| Repository | Commits |
+|:---|:---:|
+| michelplr/michelplr | 6 |
+| michelplr/html-projects- | 4 |
+| **Total** | **10** |
+
+*Milestone recorded on November 27, 2026.*
 
 ## `12` ▸ CONNECT WITH ME
 
